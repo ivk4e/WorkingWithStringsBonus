@@ -53,7 +53,7 @@ namespace WorkingWithStringsBonus
 		{
 			//Take the first 2 letters of the first name.
 			//Change the position of the 2 letters(the second becomes first and vice versa), example ‘ab’->’ba’
-			string firstTwo = firstName.Substring(0, 1);
+			string firstTwo = firstName.Substring(0, 2);
 			string swappedFirst = $"{firstTwo[1]}{firstTwo[0]}";
 
 			//Take the last 3 letters of the last name.
@@ -65,6 +65,7 @@ namespace WorkingWithStringsBonus
 			//Convert the result to uppercase.
 			string text = string.Concat(swappedFirst, swappedLast).ToUpper();
 
+			Console.WriteLine(text);
 			//Bonus** Shift each letter 3 letters to the right, example:
 			//“ANI” -> “DQL”
 			//if it happens that the letter is X, Y or Z -> start from the beginning of the alphabet
